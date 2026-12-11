@@ -1,0 +1,7 @@
+limit: 60.0 km/h
+
+car-a.txt
+0.0 -> 2.0: 90.0 km/h
+
+car-b.txt
+no exceedances
